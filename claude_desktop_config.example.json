@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wallet": {
+      "command": "D:\\wallet_mcp\\.venv\\Scripts\\python.exe",
+      "args": ["D:\\wallet_mcp\\server.py"],
+      "env": {
+        "WALLET_DB": "D:\\wallet_mcp\\data\\demo.db"
+      }
+    }
+  }
+}
